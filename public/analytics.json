@@ -1,0 +1,22 @@
+{
+  "totalApplicants": 1200,
+  "verifiedApplicants": 800,
+  "rejectedApplicants": 150,
+  "applicationsPerProgram": [
+    { "program": "MBA", "count": 300 },
+    { "program": "B.Tech", "count": 500 },
+    { "program": "MCA", "count": 200 },
+    { "program": "PhD", "count": 100 },
+    { "program": "BBA", "count": 150 },
+    { "program": "LLB", "count": 180 },
+    { "program": "M.Tech", "count": 220 }
+  ],
+  "applicationTrends": [
+    { "date": "2024-06-20", "count": 50 },
+    { "date": "2025-08-21", "count": 70 },
+    { "date": "2024-03-22", "count": 90 },
+    { "date": "2025-08-23", "count": 110 },
+    { "date": "2025-08-24", "count": 130 },
+    { "date": "2025-08-25", "count": 150 }
+  ]
+}
